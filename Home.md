@@ -1,1 +1,1 @@
-Welcome to the SmartScanWCPP wiki!
+[Setting Up React Native](https://www.raywenderlich.com/247-react-native-tutorial-building-android-apps-with-javascript)
